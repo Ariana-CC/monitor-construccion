@@ -128,6 +128,16 @@
    "t": "2026-11-27T15:13:29-05:00",
    "ticker": "CPACASC1"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261130165301/CEMENTOS32PACASMAYO32SET4526.PDF": {
+   "fuente": "BVL",
+   "t": "2026-11-30T16:59:38-05:00",
+   "ticker": "CPACASC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261130165301/SMV32CPSAA323011202632CLASIFICADORAAPOYO.PDF": {
+   "fuente": "BVL",
+   "t": "2026-11-30T16:59:38-05:00",
+   "ticker": "CPACASC1"
+  },
   "CMF:2026110702307": {
    "fuente": "CMF",
    "t": "2026-11-03T07:16:03-05:00",
@@ -278,9 +288,19 @@
    "t": "2026-11-20T14:29:00-05:00",
    "ticker": "CPACASC1"
   },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30742EA2-0000-C015-8619-126540129F93}": {
+   "fuente": "SMV",
+   "t": "2026-11-30T16:53:00-05:00",
+   "ticker": "CPACASC1"
+  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30F00FA2-0000-C61D-94D9-18CDD8469A5D}": {
    "fuente": "SMV",
    "t": "2026-11-24T18:41:00-05:00",
+   "ticker": "CPACASC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={40742EA2-0000-C014-A376-A64A5A1F79C9}": {
+   "fuente": "SMV",
+   "t": "2026-11-30T16:53:00-05:00",
    "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={4088F0A1-0000-C01B-941A-C21CC3ACEEB9}": {
