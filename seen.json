@@ -43,6 +43,21 @@
    "t": "2026-11-18T17:49:25-05:00",
    "ticker": "UNACEMC1"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/B60001/20261201160201/FERREYCORP32SET4526.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-01T16:10:04-05:00",
+   "ticker": "FERREYC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/B60001/20261201160201/FERREYCORP95CARTA.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-01T16:10:04-05:00",
+   "ticker": "FERREYC1"
+  },
+  "BVL:https://documents.bvl.com.pe/hhii/B60001/20261201160201/HDEI32INFORME32CLASIF32RIESGO32APOYO95SET2026.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-01T16:10:04-05:00",
+   "ticker": "FERREYC1"
+  },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261104123001/HI324532PUBLICACION32AVISO32DE32OFERTA.PDF": {
    "fuente": "BVL",
    "t": "2026-11-04T12:34:47-05:00",
@@ -338,10 +353,20 @@
    "t": "2026-11-10T19:10:00-05:00",
    "ticker": "CPACASC1"
   },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={706B33A2-0000-CB18-A578-4F63754A6905}": {
+   "fuente": "SMV",
+   "t": "2026-12-01T16:02:00-05:00",
+   "ticker": "FERREYC1"
+  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={800AE6A1-0000-C32F-B5B2-B32EC0D619B1}": {
    "fuente": "SMV",
    "t": "2026-11-16T15:25:00-05:00",
    "ticker": "UNACEMC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={806B33A2-0000-C613-8A2A-8689DDF525EC}": {
+   "fuente": "SMV",
+   "t": "2026-12-01T16:02:00-05:00",
+   "ticker": "FERREYC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={907AE6A1-0000-C715-908A-708163D2FC5C}": {
    "fuente": "SMV",
@@ -362,6 +387,11 @@
    "fuente": "SMV",
    "t": "2026-11-09T10:11:00-05:00",
    "ticker": "CPACASC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A06B33A2-0000-CE18-AAF8-940AF0972C48}": {
+   "fuente": "SMV",
+   "t": "2026-12-01T16:02:00-05:00",
+   "ticker": "FERREYC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A07AE6A1-0000-C017-9100-DA17E21058C8}": {
    "fuente": "SMV",
