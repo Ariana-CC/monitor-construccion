@@ -3,9 +3,7 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {
-  "CMF": 1
- },
+ "fallas": {},
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -418,6 +416,11 @@
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={B0D410A2-0000-CB1A-81CA-567AF6156AC7}": {
    "fuente": "SMV",
    "t": "2026-11-24T22:51:00-05:00",
+   "ticker": "CPACASC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C0BD34A2-0000-C41D-B70C-16D7135BE7C4}": {
+   "fuente": "SMV",
+   "t": "2026-12-01T22:11:00-05:00",
    "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={D05AC2A1-0000-C41D-9212-F8A8FA615695}": {
