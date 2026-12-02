@@ -153,6 +153,11 @@
    "t": "2026-11-30T16:59:38-05:00",
    "ticker": "CPACASC1"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261201221101/CARTACD00059569520261201220816.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-01T22:20:11-05:00",
+   "ticker": "CPACASC1"
+  },
   "CMF:2026110702307": {
    "fuente": "CMF",
    "t": "2026-11-03T07:16:03-05:00",
