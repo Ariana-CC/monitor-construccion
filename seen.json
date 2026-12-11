@@ -278,6 +278,11 @@
    "t": "2026-11-13T17:42:05-05:00",
    "ticker": "CELSIA"
   },
+  "SIMEV:aa82575468c0040f": {
+   "fuente": "SIMEV",
+   "t": "2026-12-11T15:39:13-05:00",
+   "ticker": "PROMIGAS"
+  },
   "SIMEV:ad2e03eb4eddc3a6": {
    "fuente": "SIMEV",
    "t": "2026-11-13T12:47:19-05:00",
