@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "SIMEV": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -57,11 +59,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261104123001/HI324532PUBLICACION32AVISO32DE32OFERTA.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-04T12:34:47-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261109101101/HI324532OBSERVACIONES32OPA.PDF": {
    "fuente": "BVL",
@@ -262,11 +259,6 @@
    "fuente": "SIMEV",
    "t": "2026-11-13T09:22:21-05:00",
    "ticker": "GRUPOARGOS"
-  },
-  "SIMEV:855414ff77f31198": {
-   "fuente": "SIMEV",
-   "t": "2026-11-04T15:08:26-05:00",
-   "ticker": "CORFICOLCF"
   },
   "SIMEV:88345f54891dce72": {
    "fuente": "SIMEV",
