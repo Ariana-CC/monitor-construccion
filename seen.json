@@ -4,7 +4,8 @@
   "SK"
  ],
  "fallas": {
-  "SIMEV": 4
+  "CMF": 1,
+  "SIMEV": 5
  },
  "fuentes_iniciadas": [
   "BVL",
