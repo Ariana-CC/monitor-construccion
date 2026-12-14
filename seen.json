@@ -4,7 +4,7 @@
   "SK"
  ],
  "fallas": {
-  "SIMEV": 3
+  "SIMEV": 4
  },
  "fuentes_iniciadas": [
   "BVL",
@@ -160,6 +160,11 @@
    "t": "2026-12-03T16:05:46-05:00",
    "ticker": "CPACASC1"
   },
+  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261214165501/HI324532FORM3225.PDF": {
+   "fuente": "BVL",
+   "t": "2026-12-14T16:58:23-05:00",
+   "ticker": "CPACASC1"
+  },
   "CMF:2026110716071": {
    "fuente": "CMF",
    "t": "2026-11-10T18:20:22-05:00",
@@ -313,6 +318,11 @@
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={1061D7A1-0000-C31A-9172-9AA06B7D03AC}": {
    "fuente": "SMV",
    "t": "2026-11-13T19:06:00-05:00",
+   "ticker": "CPACASC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={108E76A2-0000-CC1B-83E3-30849BC306EE}": {
+   "fuente": "SMV",
+   "t": "2026-12-14T16:55:00-05:00",
    "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={205715A2-0000-CD1E-AF6E-EF1AC7D9DB18}": {
