@@ -198,6 +198,11 @@
    "t": "2026-11-27T14:20:59.037782-05:00",
    "ticker": "SK"
   },
+  "SIMEV:04c825b4b5f3687e": {
+   "fuente": "SIMEV",
+   "t": "2026-12-15T16:36:34-05:00",
+   "ticker": "PROMIGAS"
+  },
   "SIMEV:0b35f3e2a0fbaf97": {
    "fuente": "SIMEV",
    "t": "2026-11-20T16:51:16-05:00",
@@ -236,6 +241,11 @@
   "SIMEV:4578e23b236d61ab": {
    "fuente": "SIMEV",
    "t": "2026-11-17T14:12:19-05:00",
+   "ticker": "PROMIGAS"
+  },
+  "SIMEV:555fcd1aa0be3dce": {
+   "fuente": "SIMEV",
+   "t": "2026-12-15T16:34:37-05:00",
    "ticker": "PROMIGAS"
   },
   "SIMEV:5b35d63c9c33e139": {
