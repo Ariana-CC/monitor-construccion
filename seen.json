@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -57,11 +59,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261110191001/CPSAA32REL32ACC32ADS32AL3230102026.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-10T19:16:56-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261111195401/HI3245322DA32SUBSANACI211N32ASPI.PDF": {
    "fuente": "BVL",
@@ -312,11 +309,6 @@
    "fuente": "SIMEV",
    "t": "2026-12-17T15:36:27-05:00",
    "ticker": "PROMIGAS"
-  },
-  "SIMEV:f00c9ac95fdd6f98": {
-   "fuente": "SIMEV",
-   "t": "2026-11-10T19:56:18-05:00",
-   "ticker": "CELSIA"
   },
   "SIMEV:fe14cff0edd47f48": {
    "fuente": "SIMEV",
