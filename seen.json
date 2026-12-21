@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -152,11 +154,6 @@
    "fuente": "BVL",
    "t": "2026-12-14T16:58:23-05:00",
    "ticker": "CPACASC1"
-  },
-  "CMF:2026110716071": {
-   "fuente": "CMF",
-   "t": "2026-11-10T18:20:22-05:00",
-   "ticker": "SALFACORP"
   },
   "CMF:2026110726560": {
    "fuente": "CMF",
