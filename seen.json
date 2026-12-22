@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -57,11 +59,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261111195401/HI3245322DA32SUBSANACI211N32ASPI.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-11T20:02:21-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261113190601/RSPTA32OFICIO32575745202632INF32DIRECTORIO.PDF": {
    "fuente": "BVL",
@@ -441,11 +438,6 @@
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={C0BD34A2-0000-C41D-B70C-16D7135BE7C4}": {
    "fuente": "SMV",
    "t": "2026-12-01T22:11:00-05:00",
-   "ticker": "CPACASC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E03FCDA1-0000-CE11-A61D-E4489B0C7EEB}": {
-   "fuente": "SMV",
-   "t": "2026-11-11T19:54:00-05:00",
    "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={E0B53DA2-0000-C115-90BC-8348E2BC26BC}": {
