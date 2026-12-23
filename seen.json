@@ -183,6 +183,11 @@
    "t": "2026-12-17T16:06:54-05:00",
    "ticker": "CORFICOLCF"
   },
+  "SIMEV:033379a37fcc9b7c": {
+   "fuente": "SIMEV",
+   "t": "2026-12-23T15:57:31-05:00",
+   "ticker": "PROMIGAS"
+  },
   "SIMEV:04c825b4b5f3687e": {
    "fuente": "SIMEV",
    "t": "2026-12-15T16:36:34-05:00",
@@ -233,11 +238,6 @@
    "t": "2026-12-21T18:48:34-05:00",
    "ticker": "PROMIGAS"
   },
-  "SIMEV:76b9eb875c50e1d2": {
-   "fuente": "SIMEV",
-   "t": "2026-11-13T12:46:05-05:00",
-   "ticker": "GRUPOSURA"
-  },
   "SIMEV:931b17ddab46f58b": {
    "fuente": "SIMEV",
    "t": "2026-11-13T17:42:05-05:00",
@@ -252,11 +252,6 @@
    "fuente": "SIMEV",
    "t": "2026-12-11T15:39:13-05:00",
    "ticker": "PROMIGAS"
-  },
-  "SIMEV:ad2e03eb4eddc3a6": {
-   "fuente": "SIMEV",
-   "t": "2026-11-13T12:47:19-05:00",
-   "ticker": "GRUPOSURA"
   },
   "SIMEV:bf0f25b31390adcd": {
    "fuente": "SIMEV",
