@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -196,11 +198,6 @@
   "SIMEV:0b35f3e2a0fbaf97": {
    "fuente": "SIMEV",
    "t": "2026-11-20T16:51:16-05:00",
-   "ticker": "GRUPOARGOS"
-  },
-  "SIMEV:22f2b6bc661cc926": {
-   "fuente": "SIMEV",
-   "t": "2026-11-13T17:18:22-05:00",
    "ticker": "GRUPOARGOS"
   },
   "SIMEV:364817ed09cd594d": {
