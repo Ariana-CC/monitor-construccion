@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -243,11 +245,6 @@
    "t": "2026-11-13T09:22:21-05:00",
    "ticker": "GRUPOARGOS"
   },
-  "SIMEV:88345f54891dce72": {
-   "fuente": "SIMEV",
-   "t": "2026-11-12T18:56:37-05:00",
-   "ticker": "CEMARGOS"
-  },
   "SIMEV:931b17ddab46f58b": {
    "fuente": "SIMEV",
    "t": "2026-11-13T17:42:05-05:00",
@@ -292,11 +289,6 @@
    "fuente": "SIMEV",
    "t": "2026-12-17T15:36:27-05:00",
    "ticker": "PROMIGAS"
-  },
-  "SIMEV:fe14cff0edd47f48": {
-   "fuente": "SIMEV",
-   "t": "2026-11-12T18:57:11-05:00",
-   "ticker": "CELSIA"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={1061D7A1-0000-C31A-9172-9AA06B7D03AC}": {
    "fuente": "SMV",
