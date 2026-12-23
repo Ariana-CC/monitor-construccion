@@ -318,6 +318,11 @@
    "t": "2026-11-18T16:20:00-05:00",
    "ticker": "UNACEMC1"
   },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={40E1A3A2-0000-CF19-B46B-3A68FDFBC2E6}": {
+   "fuente": "SMV",
+   "t": "2026-12-23T12:09:00-05:00",
+   "ticker": "UNACEMC1"
+  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={508AE6A1-0000-C83E-8EE4-9355E3A95ECC}": {
    "fuente": "SMV",
    "t": "2026-11-16T17:45:00-05:00",
