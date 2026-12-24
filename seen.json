@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -62,11 +64,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261113190601/RSPTA32OFICIO32575745202632INF32DIRECTORIO.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-13T19:13:11-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261116141901/HI324532AMENDMENT3223240SCHEDULE1445D41.PDF": {
    "fuente": "BVL",
@@ -233,11 +230,6 @@
    "t": "2026-12-21T18:48:34-05:00",
    "ticker": "PROMIGAS"
   },
-  "SIMEV:931b17ddab46f58b": {
-   "fuente": "SIMEV",
-   "t": "2026-11-13T17:42:05-05:00",
-   "ticker": "CELSIA"
-  },
   "SIMEV:a065aa15c9769da4": {
    "fuente": "SIMEV",
    "t": "2026-12-17T17:30:37-05:00",
@@ -272,11 +264,6 @@
    "fuente": "SIMEV",
    "t": "2026-12-17T15:36:27-05:00",
    "ticker": "PROMIGAS"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={1061D7A1-0000-C31A-9172-9AA06B7D03AC}": {
-   "fuente": "SMV",
-   "t": "2026-11-13T19:06:00-05:00",
-   "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={108E76A2-0000-CC1B-83E3-30849BC306EE}": {
    "fuente": "SMV",
