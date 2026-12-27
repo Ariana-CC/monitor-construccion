@@ -3,7 +3,9 @@
   "SALFACORP",
   "SK"
  ],
- "fallas": {},
+ "fallas": {
+  "CMF": 1
+ },
  "fuentes_iniciadas": [
   "BVL",
   "CMF",
@@ -13,26 +15,6 @@
  ],
  "heartbeat": "2026-12-25T22:42:27.762003-05:00",
  "vistos": {
-  "BVL:https://documents.bvl.com.pe/hhii/B30121/20261116152501/CIB301212026TC301.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T15:29:10-05:00",
-   "ticker": "UNACEMC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B30121/20261116172701/HDI32PUBLICACION32NEWSLETTER323T26.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T17:34:15-05:00",
-   "ticker": "UNACEMC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B30121/20261116172701/NEWSLETTER323Q2632ENG32VF.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T17:34:15-05:00",
-   "ticker": "UNACEMC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/B30121/20261116172701/NEWSLETTER323T2632ESP32VF.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T17:34:15-05:00",
-   "ticker": "UNACEMC1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/B30121/20261118161101/CARTAB301219569520261118113533.PDF": {
    "fuente": "BVL",
    "t": "2026-11-18T16:15:02-05:00",
@@ -62,16 +44,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261116141901/HI324532AMENDMENT3223240SCHEDULE1445D41.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T14:24:08-05:00",
-   "ticker": "CPACASC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261116174501/CARTACD00059569520261116173228.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-16T17:54:17-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261118174401/CARTACD00059569520261118173745.PDF": {
    "fuente": "BVL",
@@ -298,11 +270,6 @@
    "t": "2026-12-23T12:09:00-05:00",
    "ticker": "UNACEMC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={508AE6A1-0000-C83E-8EE4-9355E3A95ECC}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T17:45:00-05:00",
-   "ticker": "CPACASC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={50D5F0A1-0000-CE11-BB85-4CC4FD2890A1}": {
    "fuente": "SMV",
    "t": "2026-11-18T17:44:00-05:00",
@@ -313,30 +280,15 @@
    "t": "2026-11-23T15:03:00-05:00",
    "ticker": "CPACASC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={60CDE5A1-0000-CB18-B76D-0EF50EBA13BF}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T14:19:00-05:00",
-   "ticker": "CPACASC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={706B33A2-0000-CB18-A578-4F63754A6905}": {
    "fuente": "SMV",
    "t": "2026-12-01T16:02:00-05:00",
    "ticker": "FERREYC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={800AE6A1-0000-C32F-B5B2-B32EC0D619B1}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T15:25:00-05:00",
-   "ticker": "UNACEMC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={806B33A2-0000-C613-8A2A-8689DDF525EC}": {
    "fuente": "SMV",
    "t": "2026-12-01T16:02:00-05:00",
    "ticker": "FERREYC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={907AE6A1-0000-C715-908A-708163D2FC5C}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T17:27:00-05:00",
-   "ticker": "UNACEMC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={9080F0A1-0000-C31D-831B-9B4D7C6EC579}": {
    "fuente": "SMV",
@@ -352,16 +304,6 @@
    "fuente": "SMV",
    "t": "2026-12-01T16:02:00-05:00",
    "ticker": "FERREYC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A07AE6A1-0000-C017-9100-DA17E21058C8}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T17:27:00-05:00",
-   "ticker": "UNACEMC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A07AE6A1-0000-C33E-A822-251AC99E9FE2}": {
-   "fuente": "SMV",
-   "t": "2026-11-16T17:27:00-05:00",
-   "ticker": "UNACEMC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={A09F1EA2-0000-CC14-A9DB-D9F53581DDF3}": {
    "fuente": "SMV",
