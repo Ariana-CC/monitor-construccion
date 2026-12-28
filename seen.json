@@ -168,6 +168,11 @@
    "t": "2026-11-19T13:39:54-05:00",
    "ticker": "PROMIGAS"
   },
+  "SIMEV:3947bee35ce363fe": {
+   "fuente": "SIMEV",
+   "t": "2026-12-28T09:41:21-05:00",
+   "ticker": "GRUPOSURA"
+  },
   "SIMEV:555fcd1aa0be3dce": {
    "fuente": "SIMEV",
    "t": "2026-12-15T16:34:37-05:00",
