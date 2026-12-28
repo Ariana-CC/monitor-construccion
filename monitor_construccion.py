@@ -76,6 +76,10 @@ EMPRESAS_CMF = [
      "razon_social": "SALFACORP S.A.", "rut": "96885880"},
     {"ticker": "SK", "nombre": "Sigdo Koppers",
      "razon_social": "SIGDO KOPPERS S.A.", "rut": "99598300"},
+      {"ticker": "ENAEX", "nombre": "Enaex",
+     "razon_social": "ENAEX S.A.", "rut": "90266000"},
+    {"ticker": "PUERTOVENTANAS", "nombre": "Puerto Ventanas",
+     "razon_social": "PUERTO VENTANAS S.A.", "rut": "96602640"},
 ]
 # rut: RUT sin dígito verificador, tal como aparece en la dirección de la página
 # de la empresa en la CMF. Se usa para la sección "Información Financiera".
