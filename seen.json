@@ -15,11 +15,6 @@
  ],
  "heartbeat": "2026-12-25T22:42:27.762003-05:00",
  "vistos": {
-  "BVL:https://documents.bvl.com.pe/hhii/B30121/20261118162001/HDI ELECCION DIRECTOR INDEPENDIENTE.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-18T17:49:25-05:00",
-   "ticker": "UNACEMC1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/B30121/20261223120901/FINANCIAMIENTO32SOLIMANA.DOCX": {
    "fuente": "BVL",
    "t": "2026-12-23T12:11:53-05:00",
@@ -39,11 +34,6 @@
    "fuente": "BVL",
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
-  },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261118174401/CARTACD00059569520261118173745.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-18T17:49:25-05:00",
-   "ticker": "CPACASC1"
   },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261120142901/HI32RSPTA32OFICIO32594545202645SMV32CON32ANEXOS.PDF": {
    "fuente": "BVL",
@@ -175,6 +165,11 @@
    "t": "2026-11-20T16:51:16-05:00",
    "ticker": "GRUPOARGOS"
   },
+  "SIMEV:3643c0af56432a74": {
+   "fuente": "SIMEV",
+   "t": "2026-12-28T19:17:21-05:00",
+   "ticker": "PROMIGAS"
+  },
   "SIMEV:364817ed09cd594d": {
    "fuente": "SIMEV",
    "t": "2026-12-11T17:05:22-05:00",
@@ -269,11 +264,6 @@
    "fuente": "SMV",
    "t": "2026-12-23T12:09:00-05:00",
    "ticker": "UNACEMC1"
-  },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={50D5F0A1-0000-CE11-BB85-4CC4FD2890A1}": {
-   "fuente": "SMV",
-   "t": "2026-11-18T17:44:00-05:00",
-   "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={60020AA2-0000-C019-AFF9-4571A30B69B7}": {
    "fuente": "SMV",
