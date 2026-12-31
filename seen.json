@@ -35,11 +35,6 @@
    "t": "2026-12-01T16:10:04-05:00",
    "ticker": "FERREYC1"
   },
-  "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261120142901/HI32RSPTA32OFICIO32594545202645SMV32CON32ANEXOS.PDF": {
-   "fuente": "BVL",
-   "t": "2026-11-20T14:35:10-05:00",
-   "ticker": "CPACASC1"
-  },
   "BVL:https://documents.bvl.com.pe/hhii/CD0005/20261123150301/HI324532RESULTADOS32DE32LA32OPA.PDF": {
    "fuente": "BVL",
    "t": "2026-11-23T15:06:45-05:00",
@@ -160,11 +155,6 @@
    "t": "2026-12-15T16:36:34-05:00",
    "ticker": "PROMIGAS"
   },
-  "SIMEV:0b35f3e2a0fbaf97": {
-   "fuente": "SIMEV",
-   "t": "2026-11-20T16:51:16-05:00",
-   "ticker": "GRUPOARGOS"
-  },
   "SIMEV:3643c0af56432a74": {
    "fuente": "SIMEV",
    "t": "2026-12-28T19:17:21-05:00",
@@ -235,11 +225,6 @@
    "t": "2026-11-25T19:52:00-05:00",
    "ticker": "CPACASC1"
   },
-  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={3070FAA1-0000-C817-940B-453B36515DAD}": {
-   "fuente": "SMV",
-   "t": "2026-11-20T14:29:00-05:00",
-   "ticker": "CPACASC1"
-  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={30742EA2-0000-C015-8619-126540129F93}": {
    "fuente": "SMV",
    "t": "2026-11-30T16:53:00-05:00",
@@ -259,6 +244,11 @@
    "fuente": "SMV",
    "t": "2026-12-23T12:09:00-05:00",
    "ticker": "UNACEMC1"
+  },
+  "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={5030CEA2-0000-C61D-8D05-CA7066BF9A9E}": {
+   "fuente": "SMV",
+   "t": "2026-12-31T17:19:00-05:00",
+   "ticker": "CPACASC1"
   },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={60020AA2-0000-C019-AFF9-4571A30B69B7}": {
    "fuente": "SMV",
