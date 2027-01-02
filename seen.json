@@ -225,6 +225,11 @@
    "t": "2026-12-17T15:36:27-05:00",
    "ticker": "PROMIGAS"
   },
+  "SIMEV:fa3cd610f2ac8467": {
+   "fuente": "SIMEV",
+   "t": "2027-01-02T13:32:23-05:00",
+   "ticker": "PROMIGAS"
+  },
   "SMV:https://www.smv.gob.pe/ConsultasP8/documento.aspx?vidDoc={108E76A2-0000-CC1B-83E3-30849BC306EE}": {
    "fuente": "SMV",
    "t": "2026-12-14T16:55:00-05:00",
